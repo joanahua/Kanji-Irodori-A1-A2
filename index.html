@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Irodori Kanji Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="top-bar">
+      <div class="controls">
+        <select id="modeFilter" aria-label="Mode Soal">
+          <option value="ALL">A1 + A2</option>
+          <option value="A1">Irodori A1</option>
+          <option value="A2">Irodori A2</option>
+          <option value="WRONG">Salah Waé (0)</option>
+        </select>
+        <button id="furiganaBtn" class="mini" type="button">Furigana: ON</button>
+        <button id="soundBtn" class="mini" type="button">🔊 ON</button>
+        <button id="resetBtn" class="mini" type="button">Reset</button>
+      </div>
+      <div class="stats">
+        <span id="scoreText">Skor 0</span>
+        <span id="streakText">🔥 0</span>
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <div id="stage" class="stage">
+      <div id="avatar" class="avatar">🏴‍☠️😄</div>
+      <div id="stateLabel" class="state-label">SIAP JAWAB</div>
+    </div>
+
+    <div class="quiz-card">
+      <div>
+        <div class="meta">
+          <span id="levelBadge">A1</span>
+          <span id="qCounter">1 / 24</span>
+          <span id="readingText">...</span>
+        </div>
+        <div id="kanjiText" class="kanji">行</div>
+        <div id="feedbackText" class="feedback"></div>
+      </div>
+      <div id="optionsBox" class="options"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
