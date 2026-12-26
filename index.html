@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Yuji+Syuku&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20261226" />
 </head>
 <body>
   <div class="app">
@@ -20,6 +20,7 @@
           <option value="WRONG">Salah Waé (0)</option>
         </select>
         <button id="furiganaBtn" class="mini" type="button">Furigana: ON</button>
+        <button id="fontBtn" class="mini" type="button">Kuas: Yuji</button>
         <button id="soundBtn" class="mini" type="button">🔊 ON</button>
         <button id="resetBtn" class="mini" type="button">Reset</button>
       </div>
@@ -45,13 +46,13 @@
           <span id="qCounter">1 / 24</span>
           <span id="readingText" lang="ja">...</span>
         </div>
-        <div id="kanjiText" class="kanji" lang="ja">行</div>
+        <div id="kanjiText" class="kanji font-yuji" lang="ja" style="font-family:'Yuji Syuku','Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;">行</div>
         <div id="feedbackText" class="feedback"></div>
       </div>
       <div id="optionsBox" class="options"></div>
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261226"></script>
 </body>
 </html>
