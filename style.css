@@ -147,10 +147,14 @@ button.mini {
 
 .kanji {
   text-align: center;
-  font-size: 74px;
-  font-weight: 700;
-  line-height: 1.12;
-  margin: 6px 0;
+  font-size: clamp(78px, 22vw, 112px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 10px 0;
+  padding: 6px 0;
+  font-family: "Yuji Syuku", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-synthesis-weight: none;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
 }
 
 .feedback {
