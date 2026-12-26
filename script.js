@@ -55,7 +55,6 @@ const kanjiText = document.getElementById("kanjiText");
 const feedbackText = document.getElementById("feedbackText");
 const optionsBox = document.getElementById("optionsBox");
 
-// Efek suara sederhana tanpa file MP3 (pakai Web Audio API)
 function playTone(type) {
   if (!soundOn) return;
   try {
@@ -147,6 +146,7 @@ function renderQuestion() {
   qCounter.textContent = `${pos} / ${pool.length}`;
   progressBar.style.width = `${(pos / pool.length) * 100}%`;
   readingText.textContent = showFurigana ? q.reading : "•••";
+  kanjiText.setAttribute("lang", "ja");
   kanjiText.textContent = q.kanji;
 
   optionsBox.innerHTML = "";
