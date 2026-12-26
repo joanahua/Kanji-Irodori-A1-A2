@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Yuji+Syuku&display=swap");
+
 :root {
   --bg: #0b1120;
   --card: #162033;
@@ -152,9 +154,17 @@ button.mini {
   line-height: 1.25;
   margin: 10px 0;
   padding: 6px 0;
-  font-family: "Yuji Syuku", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
   font-synthesis-weight: none;
   text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.kanji.font-yuji {
+  font-family: "Yuji Syuku", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif !important;
+}
+
+.kanji.font-shippori {
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif !important;
+  font-weight: 800;
 }
 
 .feedback {
